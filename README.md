@@ -235,15 +235,15 @@ sps-benchmark/
 ---
 
 ## Citation
-
+<!--
 ```bibtex
-@article{sps2025,
+#@article{sps2025,
   title   = {Stability-Plasticity Score: A Unified Metric for Continual Learning},
   author  = {YOUR_NAME et al.},
   journal = {YOUR_JOURNAL},
   year    = {2025},
 }
-```
+```-->
 
 ---
 
