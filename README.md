@@ -231,11 +231,11 @@ sps-benchmark/
 ├── requirements.txt
 └── README.md
 ```
-
+<!--
 ---
 
 ## Citation
-<!--
+
 ```bibtex
 #@article{sps2025,
   title   = {Stability-Plasticity Score: A Unified Metric for Continual Learning},
