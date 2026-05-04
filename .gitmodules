@@ -1,0 +1,4 @@
+[submodule "cl_framework"]
+	path = cl_framework
+	url = https://github.com/aimagelab/mammoth.git
+	branch = master
